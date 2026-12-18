@@ -15,6 +15,11 @@ Some Terms:(refer to the  hpc cuda fortran programming documentation
 </ul>
 
 ******************************************************
+#### Check Compute Capability available for card(s)
+
+$ nvaccelinfo | grep "Device Revision Number"
+
+******************************************************
 #### Basic compilation:  
 	$ nvfortran filename.cuf -o filename 
 
