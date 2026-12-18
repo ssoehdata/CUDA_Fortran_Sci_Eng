@@ -1,0 +1,10 @@
+NVIDIA example for basic MPI test example: 
+ (documentation https://docs.nvidia.com/hpc-sdk/compilers/hpc-compilers-user-guide/index.html#using-mpi )
+
+compile:
+
+$ mpifort filename.f -o filename                    ! or filextension .f90
+
+run:
+$ mpiexec filenmame 
+
